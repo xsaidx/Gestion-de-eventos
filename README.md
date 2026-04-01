@@ -12,7 +12,7 @@ Este es un proyecto escolar de desarrollo web creado para administrar un directo
 * Fetch API para consumir los datos del servidor sin recargar la página.
 
 **Backend y Base de Datos:**
-* Java 17
+* Java 21
 * Spring Boot (REST API)
 * Spring Data JPA / Hibernate
 * MySQL
